@@ -1,8 +1,8 @@
 let homeEl = document.getElementById("home-el")
-let guestEl = document.getElementById("guest-el")
+let awayEl = document.getElementById("away-el")
 
 let homeScore = 0
-let guestScore = 0
+let awayScore = 0
 
 function add1home() {
     homeScore += 1
@@ -22,29 +22,29 @@ function add3home() {
     homeEl.setAttribute("aria-label", "Home score: " + homeScore)
 }
 
-function add1guest() {
-    guestScore += 1
-    guestEl.textContent = guestScore
-    guestEl.setAttribute("aria-label", "Guest score: " + guestScore)
+function add1away() {
+    awayScore += 1
+    awayEl.textContent = awayScore
+    awayEl.setAttribute("aria-label", "Away score: " + awayScore)
 }
 
-function add2guest() {
-    guestScore += 2
-    guestEl.textContent = guestScore
-    guestEl.setAttribute("aria-label", "Guest score: " + guestScore)
+function add2away() {
+    awayScore += 2
+    awayEl.textContent = awayScore
+    awayEl.setAttribute("aria-label", "Away score: " + awayScore)
 }
 
-function add3guest() {
-    guestScore += 3
-    guestEl.textContent = guestScore
-    guestEl.setAttribute("aria-label", "Guest score: " + guestScore)
+function add3away() {
+    awayScore += 3
+    awayEl.textContent = awayScore
+    awayEl.setAttribute("aria-label", "Away score: " + awayScore)
 }
 
 function resetScores() {
-    guestScore = 0
+    awayScore = 0
     homeScore = 0
     homeEl.textContent = 0
-    guestEl.textContent = 0
+    awayEl.textContent = 0
     homeEl.setAttribute("aria-label", "Home score: 0")
-    guestEl.setAttribute("aria-label", "Guest score: 0")
+    awayEl.setAttribute("aria-label", "Away score: 0")
 }
