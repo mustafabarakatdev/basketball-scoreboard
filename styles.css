@@ -1,0 +1,72 @@
+@font-face {
+    font-family: 'cursed';
+    src: url('cursedtimer.ttf');
+}
+
+body {
+    margin: 0;
+    background-color: #1B244A;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.title {
+    color: white;
+    margin-top: 175px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 40px;
+}
+
+.box {
+    height: 120px;
+    background-color: #080001;
+    color: #F94F6D;
+    border-radius: 5px;
+    min-width: 155px;
+    text-align: center;
+    font-family: 'cursed';
+    font-size: 90px;
+    line-height: 126.67px;
+    padding: 10px 0;
+}
+
+h4 {
+    margin: 0;
+}
+
+button {
+    color: #9AABD8;
+    font-family: 'cursed';
+    background-color: transparent;
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+    width: 50px;
+    height: 50px;
+    font-size: 22px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.btns {
+    margin-top: 26px;
+    display: flex;
+    gap: 12.5px;
+}
+
+.reset-zone {
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+}
+
+.reset-zone button {
+  border-color: #F94F6D;
+  color: #F94F6D;
+  width: auto;
+  padding: 10px 36px;
+  letter-spacing: 1px;
+}

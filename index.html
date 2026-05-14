@@ -1,0 +1,32 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="styles.css">
+        <title>Scoreboard</title>
+    </head>
+    <body>
+        <div class="container">
+            <div>
+                <h1 class="title">HOME</h1>
+                <div class="box" id="home-el" role="status" aria-label="Home score: 0">0</div>
+                <div class="btns">
+                    <button onclick="add1home()" aria-label="Add 1 to home score">+1</button>
+                    <button onclick="add2home()" aria-label="Add 2 to home score">+2</button>
+                    <button onclick="add3home()" aria-label="Add 3 to home score">+3</button>
+                </div>
+            </div>
+            <div>
+                <h1 class="title">GUEST</h1>
+                <div class="box" id="guest-el" role="status" aria-label="Guest score: 0">0</div>
+                <div class="btns">
+                    <button onclick="add1guest()" aria-label="Add 1 to guest score">+1</button>
+                    <button onclick="add2guest()" aria-label="Add 2 to guest score">+2</button>
+                    <button onclick="add3guest()" aria-label="Add 3 to guest score">+3</button>
+                </div>
+            </div>
+        </div>
+        <div class="reset-zone">
+             <button onclick="resetScores()" aria-label="Reset both scores to zero">RESET</button>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
